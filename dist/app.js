@@ -69,7 +69,7 @@ const translations = {
     learning: "I'm interested in building more applications with Python and web technologies.",
     tools: "Technologies",
     email: "Email",
-    cv: "Download résumé",
+    cv: "Download CV",
     appearance: "Theme",
     editor: "Editor",
     terminal: "Terminal",
